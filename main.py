@@ -43,6 +43,10 @@ def main() -> None:
         @app.get("/")
         async def index(request: Request):
             return templates.TemplateResponse("index.html", {"request": request})
+
+        @app.get("/about")
+        async def about(request: Request):
+            return templates.TemplateResponse("about.html", {"request": request})
         
         print("Запуск веб-интерфейса на http://localhost:8000")
 
